@@ -462,5 +462,15 @@
       <itunes:episode>45</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>After Dark: The Butcher Baker</title>
+      <description>Lana and Nikki tell the story of Robert Hansen, the Anchorage baker who confessed to murdering seventeen women, the victims he chose because he thought nobody would look for them, and Cindy Paulson, the seventeen year old survivor whose escape and courage brought him down in 1983</description>
+      <pubDate>Tue, 15 Dec 2026 19:31:59 +0000</pubDate>
+      <guid isPermaLink="false">after-dark-the-butcher-baker-2026-12-15</guid>
+      <enclosure url="https://github.com/PrincessDonutMuse/after-dark-podcast/releases/download/ep46/after-dark-the-butcher-baker-2026-12-15.mp3" length="10050717" type="audio/mpeg"/>
+      <itunes:duration>14:13</itunes:duration>
+      <itunes:episode>46</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
