@@ -472,5 +472,15 @@
       <itunes:episode>46</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>After Dark: The Kecksburg Incident</title>
+      <description>Lana and Nikki revisit December 9, 1965, when a fireball crossed six states and Ontario and the village of Kecksburg, Pennsylvania said something came down in its woods: the acorn shaped object witnesses described, the military cordon, NASA's lost records, and why the official story keeps changing</description>
+      <pubDate>Wed, 16 Dec 2026 19:33:46 +0000</pubDate>
+      <guid isPermaLink="false">after-dark-the-kecksburg-incident-2026-12-16</guid>
+      <enclosure url="https://github.com/PrincessDonutMuse/after-dark-podcast/releases/download/ep47/after-dark-the-kecksburg-incident-2026-12-16.mp3" length="10073373" type="audio/mpeg"/>
+      <itunes:duration>14:03</itunes:duration>
+      <itunes:episode>47</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
