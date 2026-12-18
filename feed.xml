@@ -492,5 +492,15 @@
       <itunes:episode>48</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>After Dark: The Pascagoula Abduction</title>
+      <description>Lana and Nikki revisit October 11, 1973, on the Pascagoula River in Mississippi, where shipyard workers Charles Hickson and Calvin Parker said a glowing object, three claw handed beings, and a twenty minute examination changed their lives, and weigh the secret sheriff office tape, the disputed polygraph, and fifty years of very different lives against the lack of physical evidence</description>
+      <pubDate>Fri, 18 Dec 2026 19:34:49 +0000</pubDate>
+      <guid isPermaLink="false">after-dark-the-pascagoula-abduction-2026-12-18</guid>
+      <enclosure url="https://github.com/PrincessDonutMuse/after-dark-podcast/releases/download/ep49/after-dark-the-pascagoula-abduction-2026-12-18.mp3" length="10694325" type="audio/mpeg"/>
+      <itunes:duration>15:22</itunes:duration>
+      <itunes:episode>49</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
