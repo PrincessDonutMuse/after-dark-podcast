@@ -502,5 +502,15 @@
       <itunes:episode>49</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>After Dark: Dennis Nilsen</title>
+      <description>Lana and Nikki tell the case of Dennis Nilsen, who murdered at least twelve young men and boys in north London between 1978 and 1983 and was caught only when a blocked drain at Cranley Gardens exposed him, with the eight identified victims named first: Stephen Holmes, Kenneth Ockenden, Martyn Duffey, William Sutherland, Malcolm Barlow, John Howlett, Graham Allen, and Stephen Sinclair</description>
+      <pubDate>Sat, 19 Dec 2026 19:32:34 +0000</pubDate>
+      <guid isPermaLink="false">after-dark-dennis-nilsen-2026-12-19</guid>
+      <enclosure url="https://github.com/PrincessDonutMuse/after-dark-podcast/releases/download/ep50/after-dark-dennis-nilsen-2026-12-19.mp3" length="10322709" type="audio/mpeg"/>
+      <itunes:duration>14:53</itunes:duration>
+      <itunes:episode>50</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
