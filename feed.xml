@@ -532,5 +532,15 @@
       <itunes:episode>52</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>After Dark: The Ariel School Encounter</title>
+      <description>Lana and Nikki go to Ariel School in Ruwa, Zimbabwe on September 16, 1994, where sixty two children said a silver craft landed in the bush and a small being in black looked back at them, and weigh the same day drawings, the BBC and Cynthia Hind interviews within days, John Mack and the environmental message, the rocket re entry two nights before, and the mass hysteria and later hoax claims</description>
+      <pubDate>Tue, 22 Dec 2026 19:33:05 +0000</pubDate>
+      <guid isPermaLink="false">after-dark-the-ariel-school-encounter-2026-12-22</guid>
+      <enclosure url="https://github.com/PrincessDonutMuse/after-dark-podcast/releases/download/ep53/after-dark-the-ariel-school-encounter-2026-12-22.mp3" length="9818421" type="audio/mpeg"/>
+      <itunes:duration>14:10</itunes:duration>
+      <itunes:episode>53</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
