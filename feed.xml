@@ -542,5 +542,15 @@
       <itunes:episode>53</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>After Dark: The Houston Mass Murders</title>
+      <description>Lana and Nikki tell the Houston Mass Murders case, Dean Corll in Houston and Pasadena, Texas between 1970 and 1973, with at least twenty eight victims named first with respect, the teenage accomplices David Brooks and Elmer Wayne Henley, the August 8, 1973 killing of Corll, the boat shed burials, and the families who were not believed when they said their sons had not run away</description>
+      <pubDate>Wed, 23 Dec 2026 19:32:45 +0000</pubDate>
+      <guid isPermaLink="false">after-dark-the-houston-mass-murders-2026-12-23</guid>
+      <enclosure url="https://github.com/PrincessDonutMuse/after-dark-podcast/releases/download/ep54/after-dark-the-houston-mass-murders-2026-12-23.mp3" length="10057269" type="audio/mpeg"/>
+      <itunes:duration>14:37</itunes:duration>
+      <itunes:episode>54</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
