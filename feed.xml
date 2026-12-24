@@ -552,5 +552,15 @@
       <itunes:episode>54</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>After Dark: The Shag Harbour Incident</title>
+      <description>Lana and Nikki go to Shag Harbour, Nova Scotia on October 4, 1967, where witnesses including RCMP officers watched a row of lights go into the sea, fishing boats and the Coast Guard launched a rescue, Canadian Forces divers searched and found nothing, and the government file left the object unidentified</description>
+      <pubDate>Thu, 24 Dec 2026 19:33:15 +0000</pubDate>
+      <guid isPermaLink="false">after-dark-the-shag-harbour-incident-2026-12-24</guid>
+      <enclosure url="https://github.com/PrincessDonutMuse/after-dark-podcast/releases/download/ep55/after-dark-the-shag-harbour-incident-2026-12-24.mp3" length="10122933" type="audio/mpeg"/>
+      <itunes:duration>14:38</itunes:duration>
+      <itunes:episode>55</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
