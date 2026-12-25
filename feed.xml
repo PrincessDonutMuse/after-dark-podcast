@@ -562,5 +562,15 @@
       <itunes:episode>55</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>After Dark: The Dating Game Killer</title>
+      <description>Lana and Nikki tell the Rodney Alcala case, the Dating Game Killer, with the victims named first with respect, Cornelia Crilley, Ellen Jane Hover, Jill Barcomb, Georgia Wixted, Charlotte Lamb, Jill Parenteau and Robin Samsoe, the September 1978 Dating Game appearance Cheryl Bradshaw declined, the Seattle storage locker photographs, the three California trials ending in 2010, the New York guilty pleas, the Christine Thornton Wyoming charge that was never tried, and the unproven estimate kept separate from the seven murders proved in court</description>
+      <pubDate>Fri, 25 Dec 2026 19:36:00 +0000</pubDate>
+      <guid isPermaLink="false">after-dark-the-dating-game-killer-2026-12-25</guid>
+      <enclosure url="https://github.com/PrincessDonutMuse/after-dark-podcast/releases/download/ep56/after-dark-the-dating-game-killer-2026-12-25.mp3" length="10145637" type="audio/mpeg"/>
+      <itunes:duration>14:34</itunes:duration>
+      <itunes:episode>56</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
