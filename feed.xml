@@ -572,5 +572,15 @@
       <itunes:episode>56</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>After Dark: The Cash-Landrum Incident</title>
+      <description>Lana and Nikki go to a pine woods road near Huffman and Dayton, Texas on December 29, 1980, where Betty Cash, Vickie Landrum and seven year old Colby Landrum reported a huge fiery diamond shaped object, a car too hot to touch and twenty three helicopters, then illness, an Army investigation that called them credible and found no military link, and a twenty million dollar lawsuit dismissed in 1986</description>
+      <pubDate>Sat, 26 Dec 2026 19:34:41 +0000</pubDate>
+      <guid isPermaLink="false">after-dark-the-cash-landrum-incident-2026-12-26</guid>
+      <enclosure url="https://github.com/PrincessDonutMuse/after-dark-podcast/releases/download/ep57/after-dark-the-cash-landrum-incident-2026-12-26.mp3" length="11519253" type="audio/mpeg"/>
+      <itunes:duration>16:26</itunes:duration>
+      <itunes:episode>57</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
